@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;1,400&family=Special+Elite&display=swap');
+
+body, html {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #1a1a1a; font-family: 'Crimson Text', serif;
+}
+
+/* Background: Your custom manuscript image */
+.manuscript-bg {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    /* Replace the URL below with your actual image path if hosting locally */
+    background-image: url('https://raw.githubusercontent.com/your-username/your-repo/main/background.jpg'); 
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.7) sepia(0.2);
+    z-index: -2;
+}
+
+/* Vignette to focus on the letter */
+.overlay-vignette {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.8) 100%);
+    z-index: -1;
+}
+
+.main-container {
+    display: flex; justify-content: center; align-items: center;
+    height: 100vh; padding: 20px;
+}
+
+/* Frosted Glass Panel */
+.frosted-letter {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px) brightness(1.2);
+    -webkit-backdrop-filter: blur(20px) brightness(1.2);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 50px;
+    border-radius: 4px;
+    max-width: 600px;
+    box-shadow: 0 50px 100px rgba(0,0,0,0.6);
+    text-align: center;
+}
+
+.golden-script {
+    color: #d4af37;
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin-bottom: 25px;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+.typewriter-text {
+    font-family: 'Special Elite', monospace;
+    color: #f0f0f0;
+    font-size: 1.1rem;
+    line-height: 1.9;
+    min-height: 160px;
+    text-align: left;
+}
+
+.btn-choice { margin-top: 40px; }
+
+button {
+    background: none;
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    padding: 10px 30px;
+    font-family: 'Crimson Text', serif;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.4s;
+    letter-spacing: 2px;
+}
+
+button:hover {
+    background: #d4af37;
+    color: #1a1a1a;
+}
+
+#noBtn {
+    border-color: rgba(255,255,255,0.3);
+    color: rgba(255,255,255,0.3);
+    margin-left: 15px;
+}
